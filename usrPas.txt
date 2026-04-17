@@ -1,0 +1,2 @@
+ali_db_user  wDfomnVXHBrTKod2
+mongodb+srv://ali_db_user:<db_password>@ali.pxf5hb7.mongodb.net/soq_iraq
